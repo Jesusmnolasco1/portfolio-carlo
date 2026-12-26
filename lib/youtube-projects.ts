@@ -9,7 +9,7 @@ export type YouTubeProject = {
   isShort: boolean;
 };
 
-// Los 8 videos, en el orden solicitado.
+// Los 9 videos, en el orden solicitado.
 export const YOUTUBE_PROJECTS: YouTubeProject[] = [
   { id: "87-E7DGlJ1E", title: "Proyecto destacado 1", isShort: false },
   { id: "Smj1RNG_7Xw", title: "Proyecto destacado 2", isShort: false },
@@ -19,6 +19,7 @@ export const YOUTUBE_PROJECTS: YouTubeProject[] = [
   { id: "KVAasJin6ck", title: "Proyecto destacado 6 (Short)", isShort: true },
   { id: "mpoRa2WsIaU", title: "Proyecto destacado 7 (Short)", isShort: true },
   { id: "EsdenjmkiQ8", title: "Proyecto destacado 8 (Short)", isShort: true },
+  { id: "4k9f2DExHAE", title: "Proyecto destacado 9 (Short)", isShort: true },
 ];
 
 // Orden de respaldo para miniaturas: maxresdefault no siempre existe
